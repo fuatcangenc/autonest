@@ -1,0 +1,442 @@
+{
+  "header": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Yağ Değişimi",
+          "href": "/services/yag-degisimi/"
+        },
+        {
+          "label": "Oto Elektrik",
+          "href": "/services/oto-elektrik/"
+        },
+        {
+          "label": "Lastik Değişimi",
+          "href": "/services/lastik-degisimi/"
+        },
+        {
+          "label": "Akü Değişimi",
+          "href": "/services/aku-degisimi/"
+        },
+        {
+          "label": "Şanzıman Onarımı",
+          "href": "/services/sanziman-onarimi/"
+        },
+        {
+          "label": "Süspansiyon ve Rot Balans",
+          "href": "/services/suspansiyon-ve-rot-balans/"
+        },
+        {
+          "label": "Fren Onarımı",
+          "href": "/services/fren-onarimi/"
+        },
+        {
+          "label": "Oto Tamir",
+          "href": "/services/oto-tamir/"
+        },
+        {
+          "label": "Motor Arıza Tespiti",
+          "href": "/services/motor-ariza-tespiti/"
+        },
+        {
+          "label": "Periyodik Bakım",
+          "href": "/services/periyodik-bakim/"
+        },
+        {
+          "label": "Klima Onarımı",
+          "href": "/services/klima-onarimi/"
+        }
+      ]
+    },
+    {
+      "label": "Onarımlar ve Kurulumlar",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Yağ Değişimi",
+          "href": "/services/yag-degisimi/",
+          "children": [
+            {
+              "label": "Motor yağı değişimi",
+              "href": "/services/yag-degisimi/#motor-yagi-degisimi"
+            },
+            {
+              "label": "Yağ filtresi değişimi",
+              "href": "/services/yag-degisimi/#yag-filtresi-degisimi"
+            },
+            {
+              "label": "Hava filtresi değişimi",
+              "href": "/services/yag-degisimi/#hava-filtresi-degisimi"
+            },
+            {
+              "label": "Yakıt filtresi değişimi",
+              "href": "/services/yag-degisimi/#yakit-filtresi-degisimi"
+            },
+            {
+              "label": "Seviye kontrolü",
+              "href": "/services/yag-degisimi/#seviye-kontrolu"
+            },
+            {
+              "label": "Kaçak kontrolü",
+              "href": "/services/yag-degisimi/#kacak-kontrolu"
+            }
+          ]
+        },
+        {
+          "label": "Oto Elektrik",
+          "href": "/services/oto-elektrik/",
+          "children": [
+            {
+              "label": "Şarj dinamosu kontrolü",
+              "href": "/services/oto-elektrik/#sarj-dinamosu-kontrolu"
+            },
+            {
+              "label": "Marş motoru onarımı",
+              "href": "/services/oto-elektrik/#mars-motoru-onarimi"
+            },
+            {
+              "label": "Aydınlatma arızası",
+              "href": "/services/oto-elektrik/#aydinlatma-arizasi"
+            },
+            {
+              "label": "Sigorta ve kablo",
+              "href": "/services/oto-elektrik/#sigorta-ve-kablo"
+            },
+            {
+              "label": "Far ve sinyal",
+              "href": "/services/oto-elektrik/#far-ve-sinyal"
+            },
+            {
+              "label": "Akü şarj sorunu",
+              "href": "/services/oto-elektrik/#aku-sarj-sorunu"
+            }
+          ]
+        },
+        {
+          "label": "Lastik Değişimi",
+          "href": "/services/lastik-degisimi/",
+          "children": [
+            {
+              "label": "Lastik değişimi",
+              "href": "/services/lastik-degisimi/#lastik-degisimi"
+            },
+            {
+              "label": "Lastik hava basıncı",
+              "href": "/services/lastik-degisimi/#lastik-hava-basinci"
+            },
+            {
+              "label": "Mevsimlik lastik",
+              "href": "/services/lastik-degisimi/#mevsimlik-lastik"
+            },
+            {
+              "label": "Rot balans",
+              "href": "/services/lastik-degisimi/#rot-balans"
+            },
+            {
+              "label": "Lastik tamiri",
+              "href": "/services/lastik-degisimi/#lastik-tamiri"
+            },
+            {
+              "label": "Jant kontrolü",
+              "href": "/services/lastik-degisimi/#jant-kontrolu"
+            }
+          ]
+        },
+        {
+          "label": "Akü Değişimi",
+          "href": "/services/aku-degisimi/",
+          "children": [
+            {
+              "label": "Akü testi",
+              "href": "/services/aku-degisimi/#aku-testi"
+            },
+            {
+              "label": "Akü şarjı",
+              "href": "/services/aku-degisimi/#aku-sarji"
+            },
+            {
+              "label": "Akü değişimi",
+              "href": "/services/aku-degisimi/#aku-degisimi"
+            },
+            {
+              "label": "Kutup başı temizliği",
+              "href": "/services/aku-degisimi/#kutup-basi-temizligi"
+            },
+            {
+              "label": "Şarj dinamosu kontrolü",
+              "href": "/services/aku-degisimi/#sarj-dinamosu-kontrolu"
+            },
+            {
+              "label": "Marş motoru kontrolü",
+              "href": "/services/aku-degisimi/#mars-motoru-kontrolu"
+            }
+          ]
+        },
+        {
+          "label": "Şanzıman Onarımı",
+          "href": "/services/sanziman-onarimi/",
+          "children": [
+            {
+              "label": "Otomatik şanzıman bakımı",
+              "href": "/services/sanziman-onarimi/#otomatik-sanziman-bakimi"
+            },
+            {
+              "label": "Manuel şanzıman onarımı",
+              "href": "/services/sanziman-onarimi/#manuel-sanziman-onarimi"
+            },
+            {
+              "label": "Debriyaj değişimi",
+              "href": "/services/sanziman-onarimi/#debriyaj-degisimi"
+            },
+            {
+              "label": "Şanzıman yağı değişimi",
+              "href": "/services/sanziman-onarimi/#sanziman-yagi-degisimi"
+            },
+            {
+              "label": "Vites geçiş sorunları",
+              "href": "/services/sanziman-onarimi/#vites-gecis-sorunlari"
+            },
+            {
+              "label": "Dişli ve rulman",
+              "href": "/services/sanziman-onarimi/#disli-ve-rulman"
+            }
+          ]
+        },
+        {
+          "label": "Süspansiyon ve Rot Balans",
+          "href": "/services/suspansiyon-ve-rot-balans/",
+          "children": [
+            {
+              "label": "Amortisör kontrolü",
+              "href": "/services/suspansiyon-ve-rot-balans/#amortisor-kontrolu"
+            },
+            {
+              "label": "Rot ve balans ayarı",
+              "href": "/services/suspansiyon-ve-rot-balans/#rot-ve-balans-ayari"
+            },
+            {
+              "label": "Salıncak ve rotil",
+              "href": "/services/suspansiyon-ve-rot-balans/#salincak-ve-rotil"
+            },
+            {
+              "label": "Süspansiyon sesi",
+              "href": "/services/suspansiyon-ve-rot-balans/#suspansiyon-sesi"
+            },
+            {
+              "label": "Ön takım kontrolü",
+              "href": "/services/suspansiyon-ve-rot-balans/#on-takim-kontrolu"
+            },
+            {
+              "label": "Direksiyon kontrolü",
+              "href": "/services/suspansiyon-ve-rot-balans/#direksiyon-kontrolu"
+            }
+          ]
+        },
+        {
+          "label": "Fren Onarımı",
+          "href": "/services/fren-onarimi/",
+          "children": [
+            {
+              "label": "Fren balata değişimi",
+              "href": "/services/fren-onarimi/#fren-balata-degisimi"
+            },
+            {
+              "label": "Disk ve tambur",
+              "href": "/services/fren-onarimi/#disk-ve-tambur"
+            },
+            {
+              "label": "Fren hidroliği",
+              "href": "/services/fren-onarimi/#fren-hidroligi"
+            },
+            {
+              "label": "Sistem hava alma",
+              "href": "/services/fren-onarimi/#sistem-hava-alma"
+            },
+            {
+              "label": "ABS arıza tespiti",
+              "href": "/services/fren-onarimi/#abs-ariza-tespiti"
+            },
+            {
+              "label": "Fren testi",
+              "href": "/services/fren-onarimi/#fren-testi"
+            }
+          ]
+        },
+        {
+          "label": "Oto Tamir",
+          "href": "/services/oto-tamir/",
+          "children": [
+            {
+              "label": "Engine diagnostics",
+              "href": "/services/oto-tamir/#engine-diagnostics"
+            },
+            {
+              "label": "Brake repair",
+              "href": "/services/oto-tamir/#brake-repair"
+            },
+            {
+              "label": "Transmission repair",
+              "href": "/services/oto-tamir/#transmission-repair"
+            },
+            {
+              "label": "Battery replacement",
+              "href": "/services/oto-tamir/#battery-replacement"
+            },
+            {
+              "label": "Tire replacement",
+              "href": "/services/oto-tamir/#tire-replacement"
+            },
+            {
+              "label": "AC repair",
+              "href": "/services/oto-tamir/#ac-repair"
+            },
+            {
+              "label": "Oil change",
+              "href": "/services/oto-tamir/#oil-change"
+            }
+          ]
+        },
+        {
+          "label": "Motor Arıza Tespiti",
+          "href": "/services/motor-ariza-tespiti/",
+          "children": [
+            {
+              "label": "Arıza kodu okuma",
+              "href": "/services/motor-ariza-tespiti/#ariza-kodu-okuma"
+            },
+            {
+              "label": "Motor performans testi",
+              "href": "/services/motor-ariza-tespiti/#motor-performans-testi"
+            },
+            {
+              "label": "Ses ve titreşim analizi",
+              "href": "/services/motor-ariza-tespiti/#ses-ve-titresim-analizi"
+            },
+            {
+              "label": "Egzoz emisyon kontrolü",
+              "href": "/services/motor-ariza-tespiti/#egzoz-emisyon-kontrolu"
+            },
+            {
+              "label": "Çalışmama nedeni bulma",
+              "href": "/services/motor-ariza-tespiti/#calismama-nedeni-bulma"
+            },
+            {
+              "label": "Test sürüşü",
+              "href": "/services/motor-ariza-tespiti/#test-surusu"
+            }
+          ]
+        },
+        {
+          "label": "Periyodik Bakım",
+          "href": "/services/periyodik-bakim/",
+          "children": [
+            {
+              "label": "Yağ ve filtre",
+              "href": "/services/periyodik-bakim/#yag-ve-filtre"
+            },
+            {
+              "label": "Fren kontrolü",
+              "href": "/services/periyodik-bakim/#fren-kontrolu"
+            },
+            {
+              "label": "Lastik kontrolü",
+              "href": "/services/periyodik-bakim/#lastik-kontrolu"
+            },
+            {
+              "label": "Akü kontrolü",
+              "href": "/services/periyodik-bakim/#aku-kontrolu"
+            },
+            {
+              "label": "Sıvı seviyeleri",
+              "href": "/services/periyodik-bakim/#sivi-seviyeleri"
+            },
+            {
+              "label": "Bakım hatırlatma",
+              "href": "/services/periyodik-bakim/#bakim-hatirlatma"
+            }
+          ]
+        },
+        {
+          "label": "Klima Onarımı",
+          "href": "/services/klima-onarimi/",
+          "children": [
+            {
+              "label": "Klima gaz dolumu",
+              "href": "/services/klima-onarimi/#klima-gaz-dolumu"
+            },
+            {
+              "label": "Gaz kaçağı tespiti",
+              "href": "/services/klima-onarimi/#gaz-kacagi-tespiti"
+            },
+            {
+              "label": "Kompresör kontrolü",
+              "href": "/services/klima-onarimi/#kompresor-kontrolu"
+            },
+            {
+              "label": "Klima bakımı",
+              "href": "/services/klima-onarimi/#klima-bakimi"
+            },
+            {
+              "label": "Polen filtresi değişimi",
+              "href": "/services/klima-onarimi/#polen-filtresi-degisimi"
+            },
+            {
+              "label": "Isıtma ve soğutma testi",
+              "href": "/services/klima-onarimi/#isitma-ve-sogutma-testi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Bize Ulaşın",
+          "href": "/contact/"
+        },
+        {
+          "label": "Hakkımızda",
+          "href": "/about/"
+        },
+        {
+          "label": "Haberler ve Güncellemeler",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "Tüm İşlemler",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Acil Durum Onarımları",
+      "href": "/services/"
+    },
+    {
+      "label": "Hizmetlerimiz",
+      "href": "/services/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/about/"
+    },
+    {
+      "label": "Haberler",
+      "href": "/blog/"
+    },
+    {
+      "label": "Bize Ulaşın",
+      "href": "/contact/"
+    }
+  ]
+}

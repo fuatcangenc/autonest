@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "AutoNest | Auto Repair, Sales & Financing in Basaksehir, Istanbul",
+    "description": "AutoNest sells and services new and used cars in Basaksehir, Istanbul. Auto repair, financing, trade-in and inspection support for local drivers.",
+    "locale": "en"
+  },
+  "topbar": {
+    "notice": "Repair & sales enquiries",
+    "hours": "Open 7 days a week"
+  },
+  "nav": {
+    "emergency": "Emergency Repair",
+    "repairs": "Repair & Servicing",
+    "renovations": "Bodywork",
+    "landlords": "Trade-In & Sales",
+    "commercial": "Fleet & Business",
+    "about": "About us",
+    "allTrades": "All Services",
+    "openMenu": "Open menu",
+    "primary": "Primary"
+  },
+  "promo": {
+    "strong": "Trade-in and financing support.",
+    "text": "Bring your car in for repair or swap it for a new one"
+  },
+  "actions": {
+    "call": "Call us",
+    "booking": "Request a booking",
+    "viewServices": "View all our services",
+    "readArticle": "Read Article",
+    "viewAllArticles": "View all articles",
+    "subscribe": "Subscribe",
+    "contact": "Contact us",
+    "backHome": "Back to the home page",
+    "sendRequest": "Send request",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "AutoNest.\nCars bought, sold and serviced.",
+    "text": "Auto repair, new and used cars, financing, trade-in and inspection support.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "I need help with",
+    "formValue": "engine diagnostics",
+    "formCta": "Request a booking",
+    "features": [
+      {
+        "label": "Same-Day Diagnosis"
+      },
+      {
+        "label": "Open 7 Days a Week"
+      },
+      {
+        "label": "New & Used Cars"
+      },
+      {
+        "label": "Financing & Trade-In"
+      }
+    ]
+  },
+  "services": {
+    "label": "OUR SERVICES",
+    "title": "Local help for your car",
+    "intro": "One team for repairs, servicing and buying or selling a car, from a noise under the bonnet to your next set of keys.",
+    "explore": "Explore",
+    "empty": "Can't see what you need?",
+    "emptyCta": "View all our services",
+    "badge": "Service",
+    "whatWeDo": "What we do",
+    "whatToExpect": "What to expect",
+    "bookTitle": "Book a visit",
+    "bookText": "Tell us what is going on with your car and we will confirm a slot."
+  },
+  "emergency": {
+    "title": "Car broken down? We're here\n7 days a week",
+    "text": "Call us and we'll advise on the next step, or",
+    "textStrong": "book a repair in minutes.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "An AutoNest service van in Basaksehir at night"
+  },
+  "testimonials": {
+    "label": "REVIEWS",
+    "title": "What our customers say...",
+    "intro": "Real people, real reviews. We're proud to be",
+    "introStrong": "rated highly",
+    "introAfter": "by our customers.",
+    "items": []
+  },
+  "stats": {
+    "title": "How we work...",
+    "items": [
+      {
+        "value": "4",
+        "text": "Steps from first call to keys in your hand.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "7",
+        "text": "Days a week, for sales and repair enquiries.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "1",
+        "text": "Team for repairs, sales, financing and trade-ins.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Inspection",
+        "note": "Before\nyou buy"
+      },
+      {
+        "name": "Financing",
+        "note": "New & used"
+      },
+      {
+        "name": "Trade-In",
+        "note": "Support"
+      },
+      {
+        "name": "Auto Repair",
+        "note": "All makes"
+      },
+      {
+        "name": "Sales",
+        "note": "New & used cars"
+      },
+      {
+        "name": "Servicing",
+        "note": "By appointment"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Serving\nBasaksehir",
+    "title": "Areas we serve",
+    "text": "Ready to get started? Enter your district or",
+    "linkLabel": "view all locations",
+    "linkHref": "/locations/",
+    "placeholder": "Enter your district",
+    "cta": "Search",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "AutoNest van with Istanbul skyline",
+    "badge": "Service areas",
+    "intro": "We serve drivers across Basaksehir and nearby Istanbul districts. Pick your area for directions and the car services we do most there.",
+    "areas": "Service areas",
+    "servicesIn": "Services we offer in {place}",
+    "whereWeOffer": "Where we offer {service}",
+    "faq": "Frequently asked questions",
+    "directions": "Directions & local details",
+    "all": "View all areas",
+    "postcode": "Enter your district",
+    "search": "Search",
+    "bandTitle": "Serving Basaksehir and nearby districts"
+  },
+  "why": {
+    "eyebrow": "WHY DRIVERS CHOOSE AUTONEST",
+    "title": "We're here for you when you need us",
+    "items": [
+      {
+        "title": "Open 7 Days a Week",
+        "text": "Come by or call any day of the week with a repair or car question.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Same-Day Diagnosis",
+        "text": "Bring your car in and we look at it the same day where we can.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "New & Used Cars",
+        "text": "Cars to buy in our stock, plus inspection support before you decide.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Financing & Trade-In",
+        "text": "Tell us your budget and your current car. We handle the rest.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Trade in your current car",
+    "text": "Bring your existing car, put its value toward a new or used car from AutoNest. We talk you through the paperwork.",
+    "note": "Ask us for details.",
+    "cta": "FIND OUT MORE",
+    "badgeTop": "GET",
+    "badgeBig": "FAIR",
+    "badgeBottom": "VALUE",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "A newly cleaned car ready for a test drive"
+  },
+  "blog": {
+    "title": "Latest news and updates",
+    "text": "Looking for advice? Read our car care and buying hints and tips, and keep up to date with AutoNest.",
+    "cta": "View all articles",
+    "read": "Read Article",
+    "readTime": "min read",
+    "empty": "No articles yet."
+  },
+  "finalCta": {
+    "title": "We're here to help, 7 days a week",
+    "text": "For repairs, car sales, financing or trade-ins, you can trust us to get it done. Call now to",
+    "textStrong": "book a visit in minutes.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "An AutoNest advisor taking a call"
+  },
+  "contact": {
+    "label": "CONTACT",
+    "title": "Book a visit",
+    "intro": "Tell us what is going on with your car or what you are looking to buy. We answer the phone 7 days a week.",
+    "form": {
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "postcode": "District",
+      "service": "What do you need help with?",
+      "message": "Tell us a little more",
+      "submit": "Send request",
+      "note": "We only use these details to arrange your visit."
+    },
+    "details": [
+      {
+        "label": "Phone",
+        "value": "020 7946 0958"
+      },
+      {
+        "label": "Email",
+        "value": "hello@autonest.co.uk"
+      },
+      {
+        "label": "Office",
+        "value": "Basaksehir, Istanbul"
+      },
+      {
+        "label": "Hours",
+        "value": "7 days a week"
+      }
+    ]
+  },
+  "about": {
+    "label": "ABOUT US",
+    "title": "Cars sold, serviced and inspected in Basaksehir",
+    "intro": "We sell new and used cars, arrange financing, take trade-ins and inspect before you buy. Same promise: clear answers, fair treatment, and a car you can trust.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "An AutoNest technician at the workshop",
+    "values": [
+      {
+        "title": "One team, every step",
+        "text": "Sales, financing, trade-in and inspection under one roof, so you are not sent between three different places for one car."
+      },
+      {
+        "title": "Price agreed before work starts",
+        "text": "You hear the price before any work begins. No surprises on the invoice."
+      },
+      {
+        "title": "Straight talk, no pressure",
+        "text": "We explain what the car needs and what it does not. No pushy upsells."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "1",
+        "text": "Place for sales, service and inspections"
+      },
+      {
+        "value": "2",
+        "text": "New and used cars"
+      },
+      {
+        "value": "4",
+        "text": "Steps from enquiry to keys"
+      },
+      {
+        "value": "0",
+        "text": "Pressure to buy"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "OUR SERVICES",
+      "title": "Car sales and auto repair",
+      "intro": "Sales, financing, trade-in and inspection, plus repair work in our workshop. Pick a service to see what is covered and how to book."
+    },
+    "blog": {
+      "label": "NEWS",
+      "title": "News and updates",
+      "intro": "Car buying and maintenance advice from our team."
+    },
+    "about": {
+      "label": "ABOUT US",
+      "title": "About AutoNest",
+      "intro": "A Basaksehir car dealer and workshop."
+    },
+    "contact": {
+      "label": "CONTACT",
+      "title": "Contact us",
+      "intro": "Call, email or send the form and we will get back to you."
+    },
+    "search": {
+      "label": "SEARCH",
+      "title": "Search",
+      "intro": "Find a service, a guide or a page."
+    },
+    "locations": {
+      "label": "SERVICE AREAS",
+      "title": "Areas we serve",
+      "intro": "Serving drivers in Basaksehir, Istanbul."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Sign up for news, updates and offers",
+    "emailPlaceholder": "Email address",
+    "subscribe": "Subscribe",
+    "address": "AutoNest\nBasaksehir\nIstanbul",
+    "columns": [
+      {
+        "title": "Urgent Repairs",
+        "links": [
+          {
+            "label": "Oil Change",
+            "href": "/services/yag-degisimi/"
+          },
+          {
+            "label": "Auto Electrical",
+            "href": "/services/oto-elektrik/"
+          },
+          {
+            "label": "Tire Replacement",
+            "href": "/services/lastik-degisimi/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/aku-degisimi/"
+          },
+          {
+            "label": "Transmission Repair",
+            "href": "/services/sanziman-onarimi/"
+          },
+          {
+            "label": "Suspension and Wheel Alignment",
+            "href": "/services/suspansiyon-ve-rot-balans/"
+          },
+          {
+            "label": "Brake Repair",
+            "href": "/services/fren-onarimi/"
+          },
+          {
+            "label": "Auto Repair",
+            "href": "/services/oto-tamir/"
+          },
+          {
+            "label": "Engine Fault Diagnosis",
+            "href": "/services/motor-ariza-tespiti/"
+          },
+          {
+            "label": "Periodic Maintenance",
+            "href": "/services/periyodik-bakim/"
+          },
+          {
+            "label": "AC Repair",
+            "href": "/services/klima-onarimi/"
+          },
+          {
+            "label": "All Services",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Our Services",
+        "links": [
+          {
+            "label": "Oil Change",
+            "href": "/services/yag-degisimi/"
+          },
+          {
+            "label": "Auto Electrical",
+            "href": "/services/oto-elektrik/"
+          },
+          {
+            "label": "Tire Replacement",
+            "href": "/services/lastik-degisimi/"
+          },
+          {
+            "label": "Battery Replacement",
+            "href": "/services/aku-degisimi/"
+          },
+          {
+            "label": "Transmission Repair",
+            "href": "/services/sanziman-onarimi/"
+          },
+          {
+            "label": "Suspension and Wheel Alignment",
+            "href": "/services/suspansiyon-ve-rot-balans/"
+          },
+          {
+            "label": "Brake Repair",
+            "href": "/services/fren-onarimi/"
+          },
+          {
+            "label": "Auto Repair",
+            "href": "/services/oto-tamir/"
+          },
+          {
+            "label": "Engine Fault Diagnosis",
+            "href": "/services/motor-ariza-tespiti/"
+          },
+          {
+            "label": "Periodic Maintenance",
+            "href": "/services/periyodik-bakim/"
+          },
+          {
+            "label": "AC Repair",
+            "href": "/services/klima-onarimi/"
+          }
+        ]
+      },
+      {
+        "title": "Useful Links",
+        "links": [
+          {
+            "label": "Contact Us",
+            "href": "/contact/"
+          },
+          {
+            "label": "About Us",
+            "href": "/about/"
+          },
+          {
+            "label": "News and Updates",
+            "href": "/blog/"
+          },
+          {
+            "label": "Careers",
+            "href": "/about/"
+          },
+          {
+            "label": "Pricing",
+            "href": "/contact/"
+          },
+          {
+            "label": "Customer Service",
+            "href": "/contact/"
+          },
+          {
+            "label": "Financing and Trade-In",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "All Rights Reserved.",
+    "company": "AutoNest, Basaksehir, Istanbul",
+    "network": "Part of"
+  },
+  "notFound": {
+    "title": "This page has broken down",
+    "text": "The page you were looking for is not here. It may have moved, or the link may be out of date.",
+    "home": "Back to the home page"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Car trouble?",
+      "text": "Call us to book a repair or inspection. We will tell you when we can look at your car and what it needs.",
+      "callLabel": "Call us for repairs",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "An AutoNest advisor taking a call"
+    },
+    "repairs": {
+      "label": "CORE SERVICES",
+      "cta": "Speak to our team"
+    },
+    "about": {
+      "title": "About us",
+      "text": "AutoNest sells and services new and used cars for drivers in Basaksehir. We support financing, trade-in and inspection, and our workshop handles repairs.",
+      "label": "USEFUL LINKS",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "An AutoNest advisor at the desk"
+    },
+    "allTrades": {
+      "title": "Cars and service, one place",
+      "text": "Sales, financing, trade-in, inspection and repair. Pick what you need.",
+      "cta": "View all our services"
+    }
+  },
+  "search": {
+    "title": "Search",
+    "intro": "Find a service, a guide or a page.",
+    "placeholder": "Search services and articles",
+    "label": "Search the site",
+    "cta": "Search",
+    "empty": "Nothing matched that search. Try a service name, like “brakes” or “inspection”.",
+    "kindService": "Service",
+    "kindArticle": "Article"
+  },
+  "tagline": "Your local car dealer and repair shop in Basaksehir.",
+  "common": {
+    "home": "Home",
+    "services": "Services",
+    "allServices": "All services",
+    "allOurServices": "All our services",
+    "repairsIn": "Auto repair in {place}",
+    "inPlace": "in {place}",
+    "allOf": "All {service}",
+    "somethingElse": "Something else",
+    "prevReviews": "Previous reviews",
+    "nextReviews": "Next reviews",
+    "rating": "{rating} out of 5",
+    "serviceIn": "{service} in {place}"
+  }
+}

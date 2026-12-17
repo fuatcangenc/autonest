@@ -1,0 +1,442 @@
+{
+  "header": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/",
+      "type": "emergency",
+      "children": [
+        {
+          "label": "Oil Change",
+          "href": "/services/yag-degisimi/"
+        },
+        {
+          "label": "Auto Electrical",
+          "href": "/services/oto-elektrik/"
+        },
+        {
+          "label": "Tire Replacement",
+          "href": "/services/lastik-degisimi/"
+        },
+        {
+          "label": "Battery Replacement",
+          "href": "/services/aku-degisimi/"
+        },
+        {
+          "label": "Transmission Repair",
+          "href": "/services/sanziman-onarimi/"
+        },
+        {
+          "label": "Suspension and Wheel Alignment",
+          "href": "/services/suspansiyon-ve-rot-balans/"
+        },
+        {
+          "label": "Brake Repair",
+          "href": "/services/fren-onarimi/"
+        },
+        {
+          "label": "Auto Repair",
+          "href": "/services/oto-tamir/"
+        },
+        {
+          "label": "Engine Fault Diagnosis",
+          "href": "/services/motor-ariza-tespiti/"
+        },
+        {
+          "label": "Periodic Maintenance",
+          "href": "/services/periyodik-bakim/"
+        },
+        {
+          "label": "AC Repair",
+          "href": "/services/klima-onarimi/"
+        }
+      ]
+    },
+    {
+      "label": "Repairs & Installations",
+      "href": "/services/",
+      "type": "repairs",
+      "children": [
+        {
+          "label": "Oil Change",
+          "href": "/services/yag-degisimi/",
+          "children": [
+            {
+              "label": "Engine oil change",
+              "href": "/services/yag-degisimi/#engine-oil-change"
+            },
+            {
+              "label": "Oil filter replacement",
+              "href": "/services/yag-degisimi/#oil-filter-replacement"
+            },
+            {
+              "label": "Air filter replacement",
+              "href": "/services/yag-degisimi/#air-filter-replacement"
+            },
+            {
+              "label": "Fuel filter replacement",
+              "href": "/services/yag-degisimi/#fuel-filter-replacement"
+            },
+            {
+              "label": "Level check",
+              "href": "/services/yag-degisimi/#level-check"
+            },
+            {
+              "label": "Leak check",
+              "href": "/services/yag-degisimi/#leak-check"
+            }
+          ]
+        },
+        {
+          "label": "Auto Electrical",
+          "href": "/services/oto-elektrik/",
+          "children": [
+            {
+              "label": "Alternator check",
+              "href": "/services/oto-elektrik/#alternator-check"
+            },
+            {
+              "label": "Starter motor repair",
+              "href": "/services/oto-elektrik/#starter-motor-repair"
+            },
+            {
+              "label": "Lighting fault",
+              "href": "/services/oto-elektrik/#lighting-fault"
+            },
+            {
+              "label": "Fuses and wiring",
+              "href": "/services/oto-elektrik/#fuses-and-wiring"
+            },
+            {
+              "label": "Headlights and signals",
+              "href": "/services/oto-elektrik/#headlights-and-signals"
+            },
+            {
+              "label": "Battery charging problem",
+              "href": "/services/oto-elektrik/#battery-charging-problem"
+            }
+          ]
+        },
+        {
+          "label": "Tire Replacement",
+          "href": "/services/lastik-degisimi/",
+          "children": [
+            {
+              "label": "Tire replacement",
+              "href": "/services/lastik-degisimi/#tire-replacement"
+            },
+            {
+              "label": "Tire pressure",
+              "href": "/services/lastik-degisimi/#tire-pressure"
+            },
+            {
+              "label": "Seasonal tires",
+              "href": "/services/lastik-degisimi/#seasonal-tires"
+            },
+            {
+              "label": "Wheel alignment and balancing",
+              "href": "/services/lastik-degisimi/#wheel-alignment-and-balancing"
+            },
+            {
+              "label": "Tire repair",
+              "href": "/services/lastik-degisimi/#tire-repair"
+            },
+            {
+              "label": "Wheel rim check",
+              "href": "/services/lastik-degisimi/#wheel-rim-check"
+            }
+          ]
+        },
+        {
+          "label": "Battery Replacement",
+          "href": "/services/aku-degisimi/",
+          "children": [
+            {
+              "label": "Battery test",
+              "href": "/services/aku-degisimi/#battery-test"
+            },
+            {
+              "label": "Battery charging",
+              "href": "/services/aku-degisimi/#battery-charging"
+            },
+            {
+              "label": "Battery replacement",
+              "href": "/services/aku-degisimi/#battery-replacement"
+            },
+            {
+              "label": "Terminal cleaning",
+              "href": "/services/aku-degisimi/#terminal-cleaning"
+            },
+            {
+              "label": "Alternator check",
+              "href": "/services/aku-degisimi/#alternator-check"
+            },
+            {
+              "label": "Starter motor check",
+              "href": "/services/aku-degisimi/#starter-motor-check"
+            }
+          ]
+        },
+        {
+          "label": "Transmission Repair",
+          "href": "/services/sanziman-onarimi/",
+          "children": [
+            {
+              "label": "Automatic transmission service",
+              "href": "/services/sanziman-onarimi/#automatic-transmission-service"
+            },
+            {
+              "label": "Manual transmission repair",
+              "href": "/services/sanziman-onarimi/#manual-transmission-repair"
+            },
+            {
+              "label": "Clutch replacement",
+              "href": "/services/sanziman-onarimi/#clutch-replacement"
+            },
+            {
+              "label": "Transmission fluid change",
+              "href": "/services/sanziman-onarimi/#transmission-fluid-change"
+            },
+            {
+              "label": "Gear shift problems",
+              "href": "/services/sanziman-onarimi/#gear-shift-problems"
+            },
+            {
+              "label": "Gears and bearings",
+              "href": "/services/sanziman-onarimi/#gears-and-bearings"
+            }
+          ]
+        },
+        {
+          "label": "Suspension and Wheel Alignment",
+          "href": "/services/suspansiyon-ve-rot-balans/",
+          "children": [
+            {
+              "label": "Shock absorber check",
+              "href": "/services/suspansiyon-ve-rot-balans/#shock-absorber-check"
+            },
+            {
+              "label": "Alignment and balancing",
+              "href": "/services/suspansiyon-ve-rot-balans/#alignment-and-balancing"
+            },
+            {
+              "label": "Control arms and ball joints",
+              "href": "/services/suspansiyon-ve-rot-balans/#control-arms-and-ball-joints"
+            },
+            {
+              "label": "Suspension noise",
+              "href": "/services/suspansiyon-ve-rot-balans/#suspension-noise"
+            },
+            {
+              "label": "Front end check",
+              "href": "/services/suspansiyon-ve-rot-balans/#front-end-check"
+            },
+            {
+              "label": "Steering check",
+              "href": "/services/suspansiyon-ve-rot-balans/#steering-check"
+            }
+          ]
+        },
+        {
+          "label": "Brake Repair",
+          "href": "/services/fren-onarimi/",
+          "children": [
+            {
+              "label": "Brake pad replacement",
+              "href": "/services/fren-onarimi/#brake-pad-replacement"
+            },
+            {
+              "label": "Disc and drum",
+              "href": "/services/fren-onarimi/#disc-and-drum"
+            },
+            {
+              "label": "Brake fluid",
+              "href": "/services/fren-onarimi/#brake-fluid"
+            },
+            {
+              "label": "System bleeding",
+              "href": "/services/fren-onarimi/#system-bleeding"
+            },
+            {
+              "label": "ABS fault diagnosis",
+              "href": "/services/fren-onarimi/#abs-fault-diagnosis"
+            },
+            {
+              "label": "Brake test",
+              "href": "/services/fren-onarimi/#brake-test"
+            }
+          ]
+        },
+        {
+          "label": "Auto Repair",
+          "href": "/services/oto-tamir/",
+          "children": [
+            {
+              "label": "Engine diagnostics",
+              "href": "/services/oto-tamir/#engine-diagnostics"
+            },
+            {
+              "label": "Brake repair",
+              "href": "/services/oto-tamir/#brake-repair"
+            },
+            {
+              "label": "Transmission repair",
+              "href": "/services/oto-tamir/#transmission-repair"
+            },
+            {
+              "label": "Battery replacement",
+              "href": "/services/oto-tamir/#battery-replacement"
+            },
+            {
+              "label": "Tire replacement",
+              "href": "/services/oto-tamir/#tire-replacement"
+            },
+            {
+              "label": "AC repair",
+              "href": "/services/oto-tamir/#ac-repair"
+            },
+            {
+              "label": "Oil change",
+              "href": "/services/oto-tamir/#oil-change"
+            }
+          ]
+        },
+        {
+          "label": "Engine Fault Diagnosis",
+          "href": "/services/motor-ariza-tespiti/",
+          "children": [
+            {
+              "label": "Fault code reading",
+              "href": "/services/motor-ariza-tespiti/#fault-code-reading"
+            },
+            {
+              "label": "Engine performance test",
+              "href": "/services/motor-ariza-tespiti/#engine-performance-test"
+            },
+            {
+              "label": "Noise and vibration analysis",
+              "href": "/services/motor-ariza-tespiti/#noise-and-vibration-analysis"
+            },
+            {
+              "label": "Exhaust emission check",
+              "href": "/services/motor-ariza-tespiti/#exhaust-emission-check"
+            },
+            {
+              "label": "Find no-start cause",
+              "href": "/services/motor-ariza-tespiti/#find-no-start-cause"
+            },
+            {
+              "label": "Test drive",
+              "href": "/services/motor-ariza-tespiti/#test-drive"
+            }
+          ]
+        },
+        {
+          "label": "Periodic Maintenance",
+          "href": "/services/periyodik-bakim/",
+          "children": [
+            {
+              "label": "Oil and filter",
+              "href": "/services/periyodik-bakim/#oil-and-filter"
+            },
+            {
+              "label": "Brake check",
+              "href": "/services/periyodik-bakim/#brake-check"
+            },
+            {
+              "label": "Tire check",
+              "href": "/services/periyodik-bakim/#tire-check"
+            },
+            {
+              "label": "Battery check",
+              "href": "/services/periyodik-bakim/#battery-check"
+            },
+            {
+              "label": "Fluid levels",
+              "href": "/services/periyodik-bakim/#fluid-levels"
+            },
+            {
+              "label": "Service reminder",
+              "href": "/services/periyodik-bakim/#service-reminder"
+            }
+          ]
+        },
+        {
+          "label": "AC Repair",
+          "href": "/services/klima-onarimi/",
+          "children": [
+            {
+              "label": "AC refrigerant recharge",
+              "href": "/services/klima-onarimi/#ac-refrigerant-recharge"
+            },
+            {
+              "label": "Refrigerant leak detection",
+              "href": "/services/klima-onarimi/#refrigerant-leak-detection"
+            },
+            {
+              "label": "Compressor check",
+              "href": "/services/klima-onarimi/#compressor-check"
+            },
+            {
+              "label": "AC service",
+              "href": "/services/klima-onarimi/#ac-service"
+            },
+            {
+              "label": "Pollen filter replacement",
+              "href": "/services/klima-onarimi/#pollen-filter-replacement"
+            },
+            {
+              "label": "Heating and cooling test",
+              "href": "/services/klima-onarimi/#heating-and-cooling-test"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "About us",
+      "href": "/about/",
+      "type": "about",
+      "children": [
+        {
+          "label": "Contact Us",
+          "href": "/contact/"
+        },
+        {
+          "label": "About Us",
+          "href": "/about/"
+        },
+        {
+          "label": "News & Updates",
+          "href": "/blog/"
+        }
+      ]
+    },
+    {
+      "label": "All Trades",
+      "href": "/services/",
+      "type": "allTrades"
+    }
+  ],
+  "footer": [
+    {
+      "label": "Emergency Repairs",
+      "href": "/services/"
+    },
+    {
+      "label": "Our Services",
+      "href": "/services/"
+    },
+    {
+      "label": "About Us",
+      "href": "/about/"
+    },
+    {
+      "label": "News",
+      "href": "/blog/"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact/"
+    }
+  ]
+}

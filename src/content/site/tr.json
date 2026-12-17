@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "title": "AutoNest | Başakşehir'de Araç Satışı ve Oto Tamir",
+    "description": "Başakşehir ve çevresinde yeni ve ikinci el araç satışı, oto tamir, bakım, ekspertiz, finansman ve takas desteği. Tüm işlemler tek çatı altında.",
+    "locale": "tr_TR"
+  },
+  "topbar": {
+    "notice": "Satış, servis ve ekspertiz",
+    "hours": "Haftanın 7 günü açık"
+  },
+  "nav": {
+    "emergency": "Arıza Tespiti",
+    "repairs": "Tamir ve Bakım",
+    "renovations": "Araç Satışı",
+    "landlords": "Finansman ve Takas",
+    "commercial": "Ekspertiz",
+    "about": "Hakkımızda",
+    "allTrades": "Tüm Hizmetler",
+    "openMenu": "Menüyü aç",
+    "primary": "Birincil"
+  },
+  "promo": {
+    "strong": "Aracınızın bakım zamanı geldi.",
+    "text": "Servis randevunuzu bugün oluşturun"
+  },
+  "actions": {
+    "call": "Bizi arayın",
+    "booking": "Randevu talep et",
+    "viewServices": "Tüm hizmetlerimizi görün",
+    "readArticle": "Yazıyı oku",
+    "viewAllArticles": "Tüm yazıları gör",
+    "subscribe": "Abone ol",
+    "contact": "Bize ulaşın",
+    "backHome": "Ana sayfaya dön",
+    "sendRequest": "Talep gönder",
+    "whatsapp": "WhatsApp"
+  },
+  "hero": {
+    "title": "AutoNest.\nBaşakşehir'in oto servisi.",
+    "text": "Yeni ve ikinci el araç satışı, oto tamir, bakım, ekspertiz, finansman ve takas.",
+    "image": "/repair/hero-desktop.webp",
+    "mobileImage": "/repair/hero-mobile.webp",
+    "formLabel": "Şu konuda yardım istiyorum",
+    "formValue": "oto tamir",
+    "formCta": "Randevu talep et",
+    "features": [
+      {
+        "label": "Haftanın 7 Günü Açık"
+      },
+      {
+        "label": "Tek Çatı Altında Satış ve Servis"
+      },
+      {
+        "label": "Ekspertiz Desteği"
+      },
+      {
+        "label": "Finansman ve Takas"
+      }
+    ]
+  },
+  "services": {
+    "label": "HİZMETLERİMİZ",
+    "title": "Aracınız için tek adres",
+    "intro": "Bakımdan onarıma, araç satışından takasa kadar ihtiyacınız olan her şey tek çatı altında.",
+    "explore": "İncele",
+    "empty": "Aradığınız hizmeti bulamadınız mı?",
+    "emptyCta": "Tüm hizmetlerimizi görün",
+    "badge": "Hizmet",
+    "whatWeDo": "ne yapıyoruz",
+    "whatToExpect": "Ne bekleyebilirsiniz?",
+    "bookTitle": "Servis randevusu alın",
+    "bookText": "Aracınızın sorununu anlatın; size uygun gün ve saati birlikte belirleyelim."
+  },
+  "emergency": {
+    "title": "Aracınız mı arızalandı?\nburadayız",
+    "text": "Arıza tespiti ve onarım için bize ulaşın. Şimdi arayın",
+    "textStrong": "randevunuzu dakikalar içinde oluşturun.",
+    "image": "/repair/cta-van.webp",
+    "imageAlt": "AutoNest servis aracı"
+  },
+  "testimonials": {
+    "label": "YORUMLAR",
+    "title": "Müşterilerimizin söyledikleri...",
+    "intro": "Müşteri yorumlarımızı",
+    "introStrong": "burada paylaşacağız",
+    "introAfter": "yakında.",
+    "items": []
+  },
+  "stats": {
+    "title": "Rakamlar yerine hizmetlerimiz...",
+    "items": [
+      {
+        "value": "7/7",
+        "text": "Haftanın 7 günü satış ve servis hizmeti veriyoruz.",
+        "image": "/repair/stats-tools.webp"
+      },
+      {
+        "value": "3 Adım",
+        "text": "Ekspertiz, fiyat ve teslim: araç alımı üç adımda.",
+        "image": "/repair/stats-van.webp"
+      },
+      {
+        "value": "1 Çatı",
+        "text": "Satış, tamir, finansman ve takas aynı adreste.",
+        "image": "/repair/stats-engineer.webp"
+      }
+    ],
+    "accreditations": [
+      {
+        "name": "Oto Tamir",
+        "note": "Servis\nhizmeti"
+      },
+      {
+        "name": "Periyodik Bakım",
+        "note": "Randevulu"
+      },
+      {
+        "name": "Ekspertiz",
+        "note": "Alım öncesi"
+      },
+      {
+        "name": "Finansman",
+        "note": "Kredi desteği"
+      },
+      {
+        "name": "Takas",
+        "note": "Eski araç"
+      },
+      {
+        "name": "Araç Satışı",
+        "note": "Yeni ve ikinci el"
+      }
+    ]
+  },
+  "locations": {
+    "wordmark": "Başakşehir\nİstanbul",
+    "title": "Hizmet verdiğimiz bölgeler",
+    "text": "Başlamaya hazır mısınız? İlçenizi yazın veya",
+    "linkLabel": "tüm bölgeleri görün",
+    "linkHref": "/locations/",
+    "placeholder": "İlçenizi girin",
+    "cta": "Ara",
+    "image": "/repair/london-van.webp",
+    "imageAlt": "AutoNest servis aracı ve Başakşehir silueti",
+    "badge": "Hizmet bölgesi",
+    "intro": "Başakşehir merkezli ekibimizle çevredeki sürücülere ulaşıyoruz. Yol tarifi, randevu ve bölgenizde en çok yaptığımız işler için bölgenizi seçin.",
+    "areas": "Hizmet alanları",
+    "servicesIn": "{place} bölgesinde sunduğumuz hizmetler",
+    "whereWeOffer": "{service} nerede sunuluyor?",
+    "faq": "Sık sorulan sorular",
+    "directions": "Yol tarifi ve bölge bilgisi",
+    "all": "Tüm bölgeleri görün",
+    "postcode": "İlçenizi girin",
+    "search": "Ara",
+    "bandTitle": "Başakşehir ve çevresine hizmet veriyoruz"
+  },
+  "why": {
+    "eyebrow": "NEDEN AUTONEST?",
+    "title": "Aracınız için ihtiyacınız olduğunda yanınızdayız",
+    "items": [
+      {
+        "title": "Haftanın 7 Günü",
+        "text": "Aracınızla ilgili her konuda bize ulaşabilirsiniz.",
+        "image": "/repair/why-247.webp"
+      },
+      {
+        "title": "Tek Çatı Altında",
+        "text": "Satış, tamir, finansman ve takas aynı adreste.",
+        "image": "/repair/why-response.webp"
+      },
+      {
+        "title": "Ekspertiz Desteği",
+        "text": "İkinci el araç alımında kontrol desteği veriyoruz.",
+        "image": "/repair/why-experience.webp"
+      },
+      {
+        "title": "Şeffaf Yaklaşım",
+        "text": "Yapılacak işi önceden anlatır, onayınızı alırız.",
+        "image": "/repair/why-prices.webp"
+      }
+    ]
+  },
+  "offer": {
+    "title": "Servis randevunuzu alın",
+    "text": "Aracınızın bakım ve onarımı için randevu oluşturun. Uygun gün ve saati birlikte belirleyelim.",
+    "note": "Randevu için bizi arayın.",
+    "cta": "BİLGİ ALIN",
+    "badgeTop": "AÇIK",
+    "badgeBig": "7/7",
+    "badgeBottom": "GÜN",
+    "image": "/repair/offer-bathroom.webp",
+    "imageAlt": "AutoNest servis alanı"
+  },
+  "blog": {
+    "title": "Haberler ve bilgiler",
+    "text": "Araç bakımı, ikinci el alımı ve servis hakkında faydalı yazılarımızı okuyun.",
+    "cta": "Tüm yazıları görün",
+    "read": "Yazıyı oku",
+    "readTime": "dk okuma",
+    "empty": "Henüz yazı yok."
+  },
+  "finalCta": {
+    "title": "Aracınız için buradayız",
+    "text": "Satış, tamir veya takas için bize güvenebilirsiniz. Şimdi arayın",
+    "textStrong": "randevunuzu dakikalar içinde oluşturun.",
+    "image": "/repair/cta-help.webp",
+    "imageAlt": "AutoNest müşteri danışmanı telefonu yanıtlıyor"
+  },
+  "contact": {
+    "label": "İLETİŞİM",
+    "title": "Servis randevusu alın",
+    "intro": "Aracınızdaki sorunu anlatın. Telefonla ulaşın, size uygun randevu saatini birlikte belirleyelim.",
+    "form": {
+      "name": "Adınız",
+      "phone": "Telefon numarası",
+      "email": "E-posta adresi",
+      "postcode": "İlçe",
+      "service": "Hangi konuda yardım istiyorsunuz?",
+      "message": "Biraz daha detay verin",
+      "submit": "Talep gönder",
+      "note": "Bu bilgileri yalnızca randevunuzu planlamak için kullanırız."
+    },
+    "details": [
+      {
+        "label": "Telefon",
+        "value": "020 7946 0958"
+      },
+      {
+        "label": "E-posta",
+        "value": "info@autonest.com"
+      },
+      {
+        "label": "Ofis",
+        "value": "Başakşehir, İstanbul"
+      },
+      {
+        "label": "Saatler",
+        "value": "Haftanın 7 günü"
+      }
+    ]
+  },
+  "about": {
+    "label": "HAKKIMIZDA",
+    "title": "Başakşehir'de araba satışı ve servisi",
+    "intro": "Yerel sürücülere yeni ve ikinci el araç satışı, servis, finansman, takas ve inceleme desteği sunuyoruz. Amacımız aracınızı güvenle almanız ve kullanmanız.",
+    "image": "/repair/why-247.webp",
+    "imageAlt": "AutoNest danışmanı müşteriye yardım ediyor",
+    "values": [
+      {
+        "title": "Tek çatı altında",
+        "text": "Satış, servis, finansman, takas ve inceleme desteği bir arada. Ayrı ayrı yerlerle uğraşmanız gerekmiyor."
+      },
+      {
+        "title": "Başlamadan önce net",
+        "text": "Servis ve onarım öncesinde yapılacak işleri ve maliyeti konuşuruz."
+      },
+      {
+        "title": "Temiz, düzenli, saygılı",
+        "text": "Aracınızı teslim alırken düzenli ve özenli çalışırız; iş bitiminde her şeyi toparlarız."
+      }
+    ],
+    "numbers": [
+      {
+        "value": "3",
+        "text": "Takas, finansman ve inceleme adımları"
+      },
+      {
+        "value": "4",
+        "text": "Servis sürecinde dört adım"
+      },
+      {
+        "value": "1",
+        "text": "Tüm işlemler tek çatı altında"
+      },
+      {
+        "value": "2",
+        "text": "Yeni ve ikinci el araç seçenekleri"
+      }
+    ]
+  },
+  "pages": {
+    "services": {
+      "label": "HİZMETLERİMİZ",
+      "title": "Tüm işlemler tek çatı altında",
+      "intro": "Servis, onarım ve inceleme desteğimizi kendi ekibimizle veriyoruz. Kapsamı, maliyeti ve süreci görmek için bir hizmet seçin."
+    },
+    "blog": {
+      "label": "HABER",
+      "title": "Haberler ve güncellemeler",
+      "intro": "Araç bakımı ve satın alma üzerine sürücülere pratik bilgiler."
+    },
+    "about": {
+      "label": "HAKKIMIZDA",
+      "title": "AutoNest Hakkında",
+      "intro": "Başakşehir'de araba satışı, servis ve inceleme desteği."
+    },
+    "contact": {
+      "label": "İLETİŞİM",
+      "title": "Bize ulaşın",
+      "intro": "Arayın, e-posta gönderin veya formu doldurun; en kısa sürede döneriz."
+    },
+    "search": {
+      "label": "ARA",
+      "title": "Ara",
+      "intro": "Bir hizmet, rehber veya sayfa bulun."
+    },
+    "locations": {
+      "label": "HİZMET ALANLARI",
+      "title": "Hizmet verdiğimiz alanlar",
+      "intro": "Başakşehir ve çevresindeki sürücülere yerel destek."
+    }
+  },
+  "footer": {
+    "newsletterTitle": "Haberler ve güncellemeler için kaydolun",
+    "emailPlaceholder": "E-posta adresi",
+    "subscribe": "Abone ol",
+    "address": "AutoNest\nBaşakşehir\nİstanbul",
+    "columns": [
+      {
+        "title": "Acil Servis",
+        "links": [
+          {
+            "label": "Yağ Değişimi",
+            "href": "/services/yag-degisimi/"
+          },
+          {
+            "label": "Oto Elektrik",
+            "href": "/services/oto-elektrik/"
+          },
+          {
+            "label": "Lastik Değişimi",
+            "href": "/services/lastik-degisimi/"
+          },
+          {
+            "label": "Akü Değişimi",
+            "href": "/services/aku-degisimi/"
+          },
+          {
+            "label": "Şanzıman Onarımı",
+            "href": "/services/sanziman-onarimi/"
+          },
+          {
+            "label": "Süspansiyon ve Rot Balans",
+            "href": "/services/suspansiyon-ve-rot-balans/"
+          },
+          {
+            "label": "Fren Onarımı",
+            "href": "/services/fren-onarimi/"
+          },
+          {
+            "label": "Oto Tamir",
+            "href": "/services/oto-tamir/"
+          },
+          {
+            "label": "Motor Arıza Tespiti",
+            "href": "/services/motor-ariza-tespiti/"
+          },
+          {
+            "label": "Periyodik Bakım",
+            "href": "/services/periyodik-bakim/"
+          },
+          {
+            "label": "Klima Onarımı",
+            "href": "/services/klima-onarimi/"
+          },
+          {
+            "label": "Tüm Servisler",
+            "href": "/services/"
+          }
+        ]
+      },
+      {
+        "title": "Hizmetlerimiz",
+        "links": [
+          {
+            "label": "Yağ Değişimi",
+            "href": "/services/yag-degisimi/"
+          },
+          {
+            "label": "Oto Elektrik",
+            "href": "/services/oto-elektrik/"
+          },
+          {
+            "label": "Lastik Değişimi",
+            "href": "/services/lastik-degisimi/"
+          },
+          {
+            "label": "Akü Değişimi",
+            "href": "/services/aku-degisimi/"
+          },
+          {
+            "label": "Şanzıman Onarımı",
+            "href": "/services/sanziman-onarimi/"
+          },
+          {
+            "label": "Süspansiyon ve Rot Balans",
+            "href": "/services/suspansiyon-ve-rot-balans/"
+          },
+          {
+            "label": "Fren Onarımı",
+            "href": "/services/fren-onarimi/"
+          },
+          {
+            "label": "Oto Tamir",
+            "href": "/services/oto-tamir/"
+          },
+          {
+            "label": "Motor Arıza Tespiti",
+            "href": "/services/motor-ariza-tespiti/"
+          },
+          {
+            "label": "Periyodik Bakım",
+            "href": "/services/periyodik-bakim/"
+          },
+          {
+            "label": "Klima Onarımı",
+            "href": "/services/klima-onarimi/"
+          }
+        ]
+      },
+      {
+        "title": "Faydalı Bağlantılar",
+        "links": [
+          {
+            "label": "Bize Ulaşın",
+            "href": "/contact/"
+          },
+          {
+            "label": "Hakkımızda",
+            "href": "/about/"
+          },
+          {
+            "label": "Haberler ve Güncellemeler",
+            "href": "/blog/"
+          },
+          {
+            "label": "Kariyer",
+            "href": "/about/"
+          },
+          {
+            "label": "Fiyat Bilgisi",
+            "href": "/contact/"
+          },
+          {
+            "label": "Müşteri Hizmetleri",
+            "href": "/contact/"
+          },
+          {
+            "label": "Araç Sahipleri Hizmetleri",
+            "href": "/services/"
+          }
+        ]
+      }
+    ],
+    "rights": "Tüm Hakları Saklıdır.",
+    "company": "AutoNest · Başakşehir, İstanbul",
+    "network": "Bir parçası"
+  },
+  "notFound": {
+    "title": "Bu sayfa yolda kaldı",
+    "text": "Aradığınız sayfa burada değil. Taşınmış olabilir veya bağlantı güncelliğini kaybetmiş olabilir.",
+    "home": "Ana sayfaya dön"
+  },
+  "mega": {
+    "emergency": {
+      "title": "Aracınız yolda mı kaldı?",
+      "text": "Hemen arayın; Başakşehir ve çevresinde aracınız için hızlı destek sağlıyoruz.",
+      "callLabel": "Acil durumda bizi arayın",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "AutoNest danışmanı acil çağrı alıyor"
+    },
+    "repairs": {
+      "label": "TEMEL HİZMETLER",
+      "cta": "Bir ustayla konuş"
+    },
+    "about": {
+      "title": "Hakkımızda",
+      "text": "Başakşehir'de yeni ve ikinci el araç satışı ile servis hizmeti veriyoruz. Yerel sürücülerin doğru aracı bulmasına ve aracını güvenle kullanmasına yardımcı oluyoruz.",
+      "label": "FAYDALI BAĞLANTILAR",
+      "image": "/repair/cta-help.webp",
+      "imageAlt": "AutoNest danışmanı müşteriyle ilgileniyor"
+    },
+    "allTrades": {
+      "title": "Tüm işlemler tek çatı altında",
+      "text": "Satış, servis, finansman, takas ve inceleme tek yerde.",
+      "cta": "Tüm hizmetlerimizi görün"
+    }
+  },
+  "search": {
+    "title": "Ara",
+    "intro": "Bir hizmet, rehber veya sayfa bulun.",
+    "placeholder": "Hizmetleri ve yazıları arayın",
+    "label": "Sitede arama yapın",
+    "cta": "Ara",
+    "empty": "Bu aramayla eşleşen sonuç yok. \"Bakım\" veya \"takas\" gibi bir terim deneyin.",
+    "kindService": "Hizmet",
+    "kindArticle": "Yazı"
+  },
+  "tagline": "Başakşehir'de araba satışı ve servis.",
+  "common": {
+    "home": "Ana sayfa",
+    "services": "Hizmetler",
+    "allServices": "Tüm hizmetler",
+    "allOurServices": "Tüm hizmetlerimiz",
+    "repairsIn": "{place} bölgesinde araç servisi",
+    "inPlace": "{place} bölgesinde",
+    "allOf": "Tüm {service} hizmetleri",
+    "somethingElse": "Başka bir şey",
+    "prevReviews": "Önceki yorumlar",
+    "nextReviews": "Sonraki yorumlar",
+    "rating": "Değerlendirme: {rating}",
+    "serviceIn": "{place} bölgesinde {service}"
+  }
+}
